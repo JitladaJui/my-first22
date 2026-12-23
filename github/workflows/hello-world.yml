@@ -1,0 +1,13 @@
+name: My First Workflows
+
+on:
+  Push:
+  branches:
+    - main
+jobs:
+  build:
+    runs-on: ubuntu-lateat
+
+    steps:
+      - name: Sat Hello
+        runs: echo "Hello, Github Actions!"
