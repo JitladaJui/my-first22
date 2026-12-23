@@ -9,5 +9,5 @@ jobs:
     runs-on: ubuntu-lateat
 
     steps:
-      - name: Sat Hello
-        runs: echo "Hello, Github Actions!"
+      - name: Sat Hello1
+        runs: echo "Hello1, Github Actions!"
